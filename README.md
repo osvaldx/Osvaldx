@@ -5,9 +5,9 @@
 
 <p>Building resilient, scalable server-side systems with <strong>Java</strong> & <strong>Spring Boot</strong>.</p>
 
-<a href="mailto:romanonahuel24@gmail.com" style="text-decoration: none;"><img src="https://img.shields.io/badge/Gmail-18181b?style=for-the-badge&logo=gmail&logoColor=d4d4d8" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/osvaldx" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=d4d4d8" alt="LinkedIn" /></a>
-<a href="https://discord.com/users/1141746983053303820" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/Discord-18181b?style=for-the-badge&logo=discord&logoColor=d4d4d8" alt="Discord" /></a>
+<a href="mailto:romanonahuel24@gmail.com" style="text-decoration: none;"><img src="assets/badges/gmail.svg" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/osvaldx" target="_blank" style="text-decoration: none;"><img src="assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://discord.com/users/1141746983053303820" target="_blank" style="text-decoration: none;"><img src="assets/badges/discord.svg" alt="Discord" /></a>
 
 </div>
 
@@ -33,19 +33,19 @@
 <td width="50%" align="center" valign="middle">
 <p align="center"><strong>Languages</strong></p>
 
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Java-18181b?style=flat-square&logo=openjdk&logoColor=d4d4d8" alt="Java"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Rust-18181b?style=flat-square&logo=rust&logoColor=d4d4d8" alt="Rust"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=d4d4d8" alt="Python"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=d4d4d8" alt="TypeScript"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/java.svg" alt="Java"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/rust.svg" alt="Rust"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/python.svg" alt="Python"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/typescript.svg" alt="TypeScript"/></a>
 </td>
 
 <td width="50%" align="center" valign="middle">
 <p align="center"><strong>Frameworks & Libs</strong></p>
 
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Spring_Boot-18181b?style=flat-square&logo=springboot&logoColor=d4d4d8" alt="Spring Boot"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Tauri-18181b?style=flat-square&logo=tauri&logoColor=d4d4d8" alt="Tauri"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Angular-18181b?style=flat-square&logo=angular&logoColor=d4d4d8" alt="Angular"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Tailwind-18181b?style=flat-square&logo=tailwindcss&logoColor=d4d4d8" alt="Tailwind"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/spring_boot.svg" alt="Spring Boot"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/tauri.svg" alt="Tauri"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/angular.svg" alt="Angular"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/tailwind.svg" alt="Tailwind"/></a>
 </td>
 
 </tr>
@@ -55,20 +55,20 @@
 <td width="50%" align="center" valign="middle">
 <p align="center"><strong>Databases</strong></p>
 
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql&logoColor=d4d4d8" alt="MySQL"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/MongoDB-18181b?style=flat-square&logo=mongodb&logoColor=d4d4d8" alt="MongoDB"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Supabase-18181b?style=flat-square&logo=supabase&logoColor=d4d4d8" alt="Supabase"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/SQLite-18181b?style=flat-square&logo=sqlite&logoColor=d4d4d8" alt="SQLite"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/mysql.svg" alt="MySQL"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/mongodb.svg" alt="MongoDB"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/supabase.svg" alt="Supabase"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/sqlite.svg" alt="SQLite"/></a>
 </td>
 
 <td width="50%" align="center" valign="middle">
 <p align="center"><strong>Tools & Environment</strong></p>
 
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=d4d4d8" alt="Git"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=d4d4d8" alt="GitHub"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=d4d4d8" alt="Linux"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/IntelliJ-18181b?style=flat-square&logo=intellijidea&logoColor=d4d4d8" alt="IntelliJ"/></a>
-<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="https://img.shields.io/badge/Postman-18181b?style=flat-square&logo=postman&logoColor=d4d4d8" alt="Postman"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/git.svg" alt="Git"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/github.svg" alt="GitHub"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/linux.svg" alt="Linux"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/intellij.svg" alt="IntelliJ"/></a>
+<a href="https://github.com/osvaldx" style="text-decoration: none;"><img src="assets/badges/postman.svg" alt="Postman"/></a>
 </td>
 
 </tr>
